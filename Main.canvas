@@ -1,0 +1,35 @@
+{
+	"nodes":[
+		{"id":"5bf7d6aef484353a","type":"file","file":"НИР/Теория - перевод TNS.md","x":-137,"y":-247,"width":400,"height":400,"color":"5"},
+		{"id":"4567bb534538505e","type":"file","file":"НИР/Виды ИИ-моделей для задачи (WIP).md","x":-560,"y":-247,"width":400,"height":400,"color":"6"},
+		{"id":"885bab117b4d49e2","type":"text","text":"Использование других источников информации.\n\nПрим.: GaitFi (GaitFi: Robust Device-Free Human Identification via WiFi and Vision Multimodal Learning)\n\nCV(Lidar/etc) + Анализ CSI/BFI","x":-400,"y":-695,"width":360,"height":235,"color":"4"},
+		{"id":"bd49109f41f7dbb6","type":"text","text":"Проблематика безопасности незашифрованной BFI.\n\nНезашифрованная служебная информация, после перехвата, может использоваться в целях, нарушающих приватность etc.","x":-880,"y":-695,"width":449,"height":161,"color":"#6da15e"},
+		{"id":"a5f7c3eeeb6a556a","type":"text","text":"Задачи **Идентификации/Аутентификации** с применением пассивных RF меток. ","x":-7,"y":-695,"width":270,"height":118,"color":"3"},
+		{"id":"cbb00f2dba3c0af6","type":"text","text":"Идеи","x":-39,"y":-1060,"width":102,"height":60,"color":"#ffffff"},
+		{"id":"313f838738c18bb7","type":"text","text":"Задача построения карты местности на основании множественных CSI для MRX.","x":300,"y":-695,"width":320,"height":175,"color":"3"},
+		{"id":"4287e333bf7fe6a9","type":"file","file":"НИР/BFI - упрощенное.md","x":300,"y":-247,"width":400,"height":400,"color":"#8f0f0f"},
+		{"id":"30158dc093141065","type":"file","file":"Pasted image 20261126222906.png","x":720,"y":-247,"width":620,"height":322},
+		{"id":"e7b8eabec081b15b","type":"text","text":"Датасеты","x":880,"y":-1880,"width":250,"height":60},
+		{"id":"b0b7291500e74dd9","type":"text","text":"NTU-Fi","x":1301,"y":-2038,"width":250,"height":60},
+		{"id":"e4eb525bb3e18e05","type":"text","text":"Технологии","x":680,"y":-1360,"width":250,"height":60,"color":"#5e1331"},
+		{"id":"50d0d03757adb3e2","type":"text","text":"GaitFi","x":1134,"y":-1464,"width":250,"height":60,"color":"4"},
+		{"id":"00b99c2a23e68bc4","type":"text","text":"WhoFi","x":1134,"y":-1560,"width":250,"height":60,"color":"4"},
+		{"id":"31d0014405f97d7c","type":"text","text":"ARGUS","x":1134,"y":-1360,"width":250,"height":60},
+		{"id":"69a6431e7ead0e4b","type":"text","text":"TRID","x":1134,"y":-1260,"width":250,"height":60},
+		{"id":"f76cedb32ee4185d","type":"text","text":"Transparent RFID Tag Wall","x":1134,"y":-1160,"width":250,"height":60,"color":"1"},
+		{"id":"415ec9eb9bd86777","type":"text","text":"Писька","x":-1880,"y":-1100,"width":250,"height":60},
+		{"id":"0070ccb0134b95be","type":"file","file":"НИР/ЦОС.md","x":-980,"y":-247,"width":400,"height":400}
+	],
+	"edges":[
+		{"id":"7970791fe4588a14","fromNode":"cbb00f2dba3c0af6","fromSide":"bottom","toNode":"bd49109f41f7dbb6","toSide":"top","color":"4"},
+		{"id":"f6bf52d538f0b6f6","fromNode":"cbb00f2dba3c0af6","fromSide":"bottom","toNode":"885bab117b4d49e2","toSide":"top","color":"4"},
+		{"id":"e7c34dd1a151dce7","fromNode":"cbb00f2dba3c0af6","fromSide":"bottom","toNode":"a5f7c3eeeb6a556a","toSide":"top","color":"3"},
+		{"id":"e2cca413ac595e6a","fromNode":"cbb00f2dba3c0af6","fromSide":"bottom","toNode":"313f838738c18bb7","toSide":"top","color":"3"},
+		{"id":"747d06f3526ca90d","fromNode":"e7b8eabec081b15b","fromSide":"right","toNode":"b0b7291500e74dd9","toSide":"left"},
+		{"id":"bf921e91394db801","fromNode":"e4eb525bb3e18e05","fromSide":"right","toNode":"00b99c2a23e68bc4","toSide":"left"},
+		{"id":"914d658ac4f8cf82","fromNode":"e4eb525bb3e18e05","fromSide":"right","toNode":"50d0d03757adb3e2","toSide":"left"},
+		{"id":"e3c82c1a383a3865","fromNode":"e4eb525bb3e18e05","fromSide":"right","toNode":"31d0014405f97d7c","toSide":"left"},
+		{"id":"0de84fce1bbef2f5","fromNode":"e4eb525bb3e18e05","fromSide":"right","toNode":"69a6431e7ead0e4b","toSide":"left"},
+		{"id":"84216505374404b7","fromNode":"e4eb525bb3e18e05","fromSide":"right","toNode":"f76cedb32ee4185d","toSide":"left"}
+	]
+}
